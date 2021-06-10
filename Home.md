@@ -1,5 +1,5 @@
 Checkstyle:
-1. установка todo
+1. install https://plugins.jetbrains.com/plugin/1065-checkstyle-idea
 
 2. Idea settings
 `File` -> `Settings` -> `Editor` -> `Code Style` -> (Unmark) `Detect and use existing file indents for editing`

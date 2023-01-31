@@ -1,6 +1,5 @@
-Style:
+Code Style:
 * [Checkstyle](https://github.com/sovaowl95/quickstart/wiki/Checkstyle)
-* 
 
 Code quality:
 [SonarLint](https://plugins.jetbrains.com/plugin/7973-sonarlint)

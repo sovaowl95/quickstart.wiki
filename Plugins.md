@@ -1,13 +1,15 @@
 Style:
-[Checkstyle](https://github.com/sovaowl95/quickstart/wiki/Checkstyle)
-``
-[Rainbow Brackets](https://plugins.jetbrains.com/plugin/10080-rainbow-brackets)
+* [Checkstyle](https://github.com/sovaowl95/quickstart/wiki/Checkstyle)
+* 
 
-Sonar:
+Code quality:
 [SonarLint](https://plugins.jetbrains.com/plugin/7973-sonarlint)
-
-Code With me: 
-[Code With me](https://plugins.jetbrains.com/plugin/14896-code-with-me)
-
-Package Checker:
 [Package Checker](https://plugins.jetbrains.com/plugin/18337-package-checker)
+[Qodana](https://www.jetbrains.com/ru-ru/qodana/)
+
+
+Life quality: 
+* [Code With me](https://plugins.jetbrains.com/plugin/14896-code-with-me)
+* [Rainbow Brackets](https://plugins.jetbrains.com/plugin/10080-rainbow-brackets)
+* [Comments-highlighter](https://plugins.jetbrains.com/plugin/12895-comments-highlighter)
+

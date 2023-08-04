@@ -2,19 +2,19 @@ Code Style:
 * [Checkstyle](https://github.com/sovaowl95/quickstart/wiki/Checkstyle)
 
 Code quality:
-[SonarLint](https://plugins.jetbrains.com/plugin/7973-sonarlint)
-[Package Checker](https://plugins.jetbrains.com/plugin/18337-package-checker)
-[Qodana](https://www.jetbrains.com/ru-ru/qodana/)
-[findBugs](https://findbugs.sourceforge.net/)
-[pmd](https://pmd.github.io/)
+* [SonarLint](https://plugins.jetbrains.com/plugin/7973-sonarlint)
+* [Package Checker](https://plugins.jetbrains.com/plugin/18337-package-checker)
+* [Qodana](https://www.jetbrains.com/ru-ru/qodana/)
+* [findBugs](https://findbugs.sourceforge.net/)
+* [pmd](https://pmd.github.io/)
 
 Security:
-[snyk]()
-[OWASP Dependency-Check]()
+* [snyk]()
+* [OWASP Dependency-Check]()
 
 Metrics:
-[Codebeat]()
-[hitsofcode]()
+* [Codebeat]()
+* [hitsofcode]()
 
 Life quality: 
 * [Code With me](https://plugins.jetbrains.com/plugin/14896-code-with-me)

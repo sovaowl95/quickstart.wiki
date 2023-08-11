@@ -11,6 +11,8 @@ Code quality:
 Security:
 * [snyk]()
 * [OWASP Dependency-Check]()
+* [Spoon]()
+* [semgrep]()
 
 Metrics:
 * [Codebeat]()

@@ -13,6 +13,7 @@ Security:
 * [OWASP Dependency-Check]()
 * [Spoon]()
 * [semgrep]()
+* [trivy](https://trivy.dev/)
 
 Metrics:
 * [Codebeat]()
